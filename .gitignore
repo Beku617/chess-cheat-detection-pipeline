@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Chess engines and binaries (too large / third-party tools)
+engine/
+stockfish/
+lc0-v0.32.1-windows-cpu-dnnl/
+maia-chess-master/
+
+# Trained models (often large, regenerable from code)
+models/
+
+# Data files (large, and usually shouldn't be in git anyway)
+data/
+*.pgn
+
+# Temp files
+*.tmp
